@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Chloe Chan’s marketing portfolio, featuring consumer research and creative projects in Hong Kong.">
+<title>Chloe Chan | Marketing Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap');
+#chloe-edit{--paper:#f5f1e8;--ink:#23261f;--olive:#364536;--rule:#c8c7b8;background:var(--paper);color:var(--ink);font:500 14px/1.55 Manrope,Arial,sans-serif;container-type:inline-size}
+#chloe-edit *{box-sizing:border-box}
+#chloe-edit header,#chloe-edit footer{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:16px 5%;border-bottom:1px solid var(--rule)}
+#chloe-edit header strong{font-size:16px}
+#chloe-edit nav{display:flex;flex-wrap:wrap;gap:clamp(10px,3cqi,34px)}
+#chloe-edit a{color:inherit;text-underline-offset:4px}
+#chloe-edit nav a{text-decoration:none}
+#chloe-edit nav a:hover{text-decoration:underline}
+#chloe-edit .hero{display:grid;grid-template-columns:1.14fr 1fr;align-items:stretch;margin:0 5%;padding:34px 0;gap:5%;border-bottom:1px solid var(--rule)}
+#chloe-edit .intro{align-self:center;padding:14px 0}
+#chloe-edit .label{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+#chloe-edit h1,#chloe-edit h3,#chloe-edit h4{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+#chloe-edit h1{font-size:clamp(55px,10cqi,120px);line-height:.86;letter-spacing:-.033em;margin:13px 0 19px}
+#chloe-edit .intro p{max-width:38ch;margin:0}
+#chloe-edit .art{position:relative;overflow:hidden;min-height:300px;background:#263a31;isolation:isolate}
+#chloe-edit .art::before{content:"";position:absolute;inset:-16%;background:radial-gradient(ellipse at 80% 81%,#d6c584 0%,transparent 41%),radial-gradient(ellipse at 26% 22%,#889161 0%,transparent 42%),linear-gradient(142deg,#192b27,#344a37 54%,#7a693f);transform:rotate(-12deg)}
+#chloe-edit .art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(120deg,transparent 0 4px,#eae2bc18 5px 6px);mix-blend-mode:soft-light}
+#chloe-edit .orbit{position:absolute;border:1px solid #eee8cf91;border-radius:50%;width:93%;height:55%;top:24%;left:4%;transform:rotate(-33deg)}
+#chloe-edit .orbit:nth-child(2){transform:rotate(-50deg);width:84%;left:9%}
+#chloe-edit .orbit:nth-child(3){transform:rotate(-66deg);width:74%;left:14%}
+#chloe-edit .monogram{position:absolute;inset:0;display:grid;place-items:center;font:italic clamp(76px,13cqi,155px)/1 'Instrument Serif',Georgia,serif;color:#f7eed1;letter-spacing:-.12em;padding-right:.13em;text-shadow:0 3px 20px #243e2b}
+#chloe-edit .work{padding:19px 5% 27px}
+#chloe-edit .work h3{font-size:clamp(33px,5cqi,49px);margin:0 0 10px}
+#chloe-edit .projects{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+#chloe-edit article{border-top:1px solid var(--rule);padding-top:11px}
+#chloe-edit article h4{font-size:clamp(25px,3.8cqi,37px);line-height:1;margin:5px 0 7px}
+#chloe-edit article p{margin:0;max-width:40ch}
+#chloe-edit footer{border-top:1px solid var(--rule);border-bottom:0;font-size:12px}
+@container(max-width:530px){#chloe-edit .hero,#chloe-edit .projects{grid-template-columns:1fr;gap:16px}#chloe-edit .hero{padding:15px 0 22px}#chloe-edit .art{min-height:210px}#chloe-edit header{font-size:12px}}
+
+body{margin:0;background:#f5f1e8}
+#chloe-edit{max-width:1120px;margin-inline:auto}
+</style>
+</head>
+<body>
+
+<main id="chloe-edit" aria-label="Chloe Chan editorial portfolio preview">
+ <header><strong>Chloe Chan</strong><nav aria-label="Portfolio navigation"><a href="#chloe-edit-work">Selected work</a><a href="#chloe-edit-about">About</a></nav></header>
+ <section class="hero" id="chloe-edit-about">
+  <div class="intro"><div class="label">Marketing · Hong Kong</div><h1>Chloe<br><em>Chan</em></h1><p>I work across digital campaigns, consumer insights and brand strategy.</p></div>
+  <div class="art" aria-hidden="true"><span class="orbit"></span><span class="orbit"></span><span class="orbit"></span><span class="monogram">cc</span></div>
+ </section>
+ <section class="work" id="chloe-edit-work">
+  <h3>Selected work</h3>
+  <div class="projects">
+   <article><div class="label">Consumer research</div><h4>Sustainable Fashion Study</h4><p>420 survey responses informed four consumer segments and tailored messaging for each.</p></article>
+   <article><div class="label">Photography &amp; social</div><h4>Hidden Hong Kong</h4><p>A bilingual street photography project with 6,800+ organic followers.</p></article>
+  </div>
+ </section>
+ <footer><span>Chloe Chan</span><span>Marketing &amp; consumer insights</span></footer>
+</main>
+</body>
+</html>
